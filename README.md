@@ -30,3 +30,30 @@ Once you cloned the repo, you'll need to install [grunt](http://gruntjs.com/) an
 
     npm install -g grunt-cli
     npm install
+
+---
+
+## Viveka Anubhuti (Flutter Prototype)
+
+This repository also includes a Flutter prototype for the Viveka Anubhuti offline-first museum app.
+
+### Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
+
+### Project Structure
+
+```
+lib/
+  core/
+  models/
+  data/local/
+  data/remote/
+  data/repositories/
+  screens/visitor/
+  screens/admin/
+  widgets/
+```
